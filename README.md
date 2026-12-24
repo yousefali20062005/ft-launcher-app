@@ -5,11 +5,11 @@
 # FT Launcher
 ### لانشر ماينكرافت الرسمي لعائلة Family Team (Windows Desktop Edition)
 
-**لانشر ماينكرافت سريع ومبني بالكامل بـ Rust — يدعم Modrinth & CurseForge، إدارة العوالم والنسخ الاحتياطية، سيرفرات، حسابات أوفلاين ومايكروسوفت، وربط تلقائي مع Discord!**
+**لانشر ماينكرافت سريع ومبني بالكامل بـ Rust — يدعم Modrinth & CurseForge، إدارة العوالم والنسخ الاحتياطية، سيرفرات، حسابات أوفلاين، وربط تلقائي مع Discord!**
 
 <br/>
 
-[![Download FT Launcher for Windows](https://img.shields.io/badge/⬇%20Download%20FT%20Launcher%20(Setup%20.exe)-v3.0.12-6366F1?style=for-the-badge&labelColor=0D0E14)](https://github.com/yousefali20062005/ft-launcher-app/releases/latest/download/FT-Launcher-Setup.exe)
+[![Download FT Launcher for Windows](https://img.shields.io/badge/⬇%20Download%20FT%20Launcher%20(Setup%20.exe)-v3.0.13-6366F1?style=for-the-badge&labelColor=0D0E14)](https://github.com/yousefali20062005/ft-launcher-app/releases/latest/download/FT-Launcher-Setup.exe)
 
 [![Family Team Hub](https://img.shields.io/badge/🌐%20Family%20Team-Hub%20%26%20Discord-5865F2?style=for-the-badge&logoColor=white)](https://family-team.netlify.app/)
 [![Family Team Movies](https://img.shields.io/badge/🎬%20Movies%20%26%20Series-Desktop%20App-EAB963?style=for-the-badge&labelColor=09090E)](https://github.com/yousefali20062005/family-team-movies-app/releases/latest)
